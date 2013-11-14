@@ -8,7 +8,7 @@ Once this is achieved, get the bundle:
 
 Then install it:
 
-- On Windows: Unpack the zip file in `c:\users\<your-name>\AppData\Local\Plex Media Server\Plug-ins\`
+- **On Windows**: Unpack the zip file in `c:\users\<your-name>\AppData\Local\Plex Media Server\Plug-ins\`
 - On Mac: I'm not sure, but I think bundles go into `~/Library/Application Support/Plex Media Server/Plug-ins`
 - On Ubuntu: Unpack the archive into `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins`
 - On other Linux flavours: probably like Ubuntu, but look for a place with a load of other directories named `<something>.bundle`
