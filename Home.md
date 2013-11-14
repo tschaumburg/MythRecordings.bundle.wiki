@@ -4,4 +4,8 @@ This bundle is a plug-in for the Plex Media Server, which is available at [plexa
 
 The MythRecordings bundle allows Plex users to browse and play back TV recordings made by a MythTV server. If you don't know what MythTV is, go to [MyhtTV.org] (http://mythtv.org) and learn.
 
-So to be clear: in order to use this bundle, you need to download, install and configure these two great systems first.
+For a list of the features of the bundle, go to the features page.
+
+You want screenshots? We have screenshots: iPad, Web, and it also supports the Roku.
+
+Ready to install? Go to the installation page
