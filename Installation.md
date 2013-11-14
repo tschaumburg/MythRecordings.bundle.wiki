@@ -19,3 +19,9 @@ Restart the Plex server (so it picks up the new bundle):
 - **On Mac:** No idea - you're on your own
 - **On Ubuntu:** Run the command `sudo service plexmediaserver restart`
 - **On other Linuxes:** Something similar
+
+Testing that it works:
+
+Open you browser to the URL http://your-server-ip:32400/web, and you should see something like this:
+
+<img>
