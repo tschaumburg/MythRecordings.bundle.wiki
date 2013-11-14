@@ -8,4 +8,4 @@ For a list of the features of the bundle, go to the features page.
 
 You want screenshots? We have screenshots: iPad, Web, and it also supports the Roku.
 
-Ready to install? Go to the [installation](./Installation page)
+Ready to install? Go to the [installation](./wiki/Installation) page.
