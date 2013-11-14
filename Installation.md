@@ -1,4 +1,4 @@
-To be clear: in order to use this bundle, you need to download, install and configure these two great systems first.
+To be clear: this bundle connects [Plex](http://www.plexapp.com) with [MythTV](http://mythtv.org). In order to use it, you need to download, install and configure these two great systems first.
 
 Once this is achieved, get the bundle:
 
