@@ -9,13 +9,13 @@ Once this is achieved, get the bundle:
 Then install it:
 
 - **On Windows**: Unpack the zip file in `c:\users\<your-name>\AppData\Local\Plex Media Server\Plug-ins\`
-- On Mac: I'm not sure, but I think bundles go into `~/Library/Application Support/Plex Media Server/Plug-ins`
-- On Ubuntu: Unpack the archive into `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins`
-- On other Linux flavours: probably like Ubuntu, but look for a place with a load of other directories named `<something>.bundle`
+- **On Mac:** I'm not sure, but I think bundles go into `~/Library/Application Support/Plex Media Server/Plug-ins`
+- **On Ubuntu:** Unpack the archive into `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins`
+- **On other Linux flavours:** probably like Ubuntu, but look for a place with a load of other directories named `<something>.bundle`
 
 Restart the Plex server (so it picks up the new bundle):
 
-- On Windows: There's a little Plex icon in the lower-right of your screen - right-click it and choose "exit". Then start Plex again from the Start-menu
-- On Mac: No idea - you're on your own
-- On Ubuntu: Run the command `sudo service plexmediaserver restart`
-- On other Linuxes: Something similar
+- **On Windows:** There's a little Plex icon in the lower-right of your screen - right-click it and choose "exit". Then start Plex again from the Start-menu
+- **On Mac:** No idea - you're on your own
+- **On Ubuntu:** Run the command `sudo service plexmediaserver restart`
+- **On other Linuxes:** Something similar
