@@ -6,6 +6,6 @@ The MythRecordings bundle allows Plex users to browse and play back TV recording
 
 For a list of the features of the bundle, go to the features page.
 
-You want screenshots? We have screenshots: iPad, Web, and it also supports the Roku.
+You want screenshots? We have screenshots: [[iPad screenshots]], Web, and it also supports the Roku.
 
 Ready to install? Go to the [[Installation]] page.
