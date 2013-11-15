@@ -24,4 +24,4 @@ Testing that it works:
 
 - Open you browser to the URL http://your-server-ip:32400/web, and you should see something like this:
 
-<img>
+[[images/web1.png]]
