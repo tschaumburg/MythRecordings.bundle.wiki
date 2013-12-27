@@ -13,6 +13,8 @@ Then install it:
 - **On Ubuntu:** Unpack the archive into `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins`
 - **On other Linux flavours:** probably like Ubuntu, but look for a place with a load of other directories named `<something>.bundle`
 
+**NOTE:** When you unpack the zip (or tar.gz) file, you need to ensure that the top-level directory is called "MythRecordings.bundle" (not "MythRecordings.bundle.0.2", or whatever your unpacking utility may have decided) - otherwise Plex will not recognize the directory as a plug-in! 
+
 Restart the Plex server (so it picks up the new bundle):
 
 - **On Windows:** There's a little Plex icon in the lower-right of your screen - right-click it and choose "exit". Then start Plex again from the Start-menu
