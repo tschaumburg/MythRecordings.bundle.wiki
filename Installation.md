@@ -11,6 +11,7 @@ Then install it:
 - **On Windows**: Unpack the zip file in `c:\users\<your-name>\AppData\Local\Plex Media Server\Plug-ins\`
 - **On Mac:** I'm not sure, but I think bundles go into `~/Library/Application Support/Plex Media Server/Plug-ins`
 - **On Ubuntu:** Unpack the archive into `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins`
+- **On FreeBSD 9.X:** Unpack into `/usr/local/plexdata/Plex Media Server/Plug-ins/`
 - **On other Linux flavours:** probably like Ubuntu, but look for a place with a load of other directories named `<something>.bundle`
 
 **NOTE:** When you unpack the zip (or tar.gz) file, you need to ensure that the top-level directory is called "MythRecordings.bundle" (not "MythRecordings.bundle.0.2", or whatever your unpacking utility may have decided) - otherwise Plex will not recognize the directory as a plug-in! 
