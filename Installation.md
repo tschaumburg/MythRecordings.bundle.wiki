@@ -1,13 +1,13 @@
 To be clear: this bundle connects [Plex](http://www.plexapp.com) with [MythTV](http://mythtv.org). In order to use it, you need to download, install and configure these two great systems first.
 
-Once this is achieved, get the bundle:
+Once this is achieved, download, install and configure the plug-in.
 
+### Download the plug-in
 - Go to https://github.com/tschaumburg/MythRecordings.bundle/releases
 - Pick the release you want - probably the newest.
 - Click the "Source code (zip)" or "Source code (tar.gz)" button, depending on how you want it packaged
 
-Then install it:
-
+### Install the plug-in
 - **On Windows**: Unpack the zip file in `c:\users\<your-name>\AppData\Local\Plex Media Server\Plug-ins\`
 - **On Mac:** I'm not sure, but I think bundles go into `~/Library/Application Support/Plex Media Server/Plug-ins`
 - **On Ubuntu:** Unpack the archive into `/var/lib/plexmediaserver/Library/Application Support/Plex Media Server/Plug-ins`
@@ -18,13 +18,20 @@ Then install it:
 
 Restart the Plex server (so it picks up the new bundle):
 
-- **On Windows:** There's a little Plex icon in the lower-right of your screen - right-click it and choose "exit". Then start Plex again from the Start-menu
-- **On Mac:** No idea - you're on your own
+- **On Windows:** There's a little Plex icon in the lower-right of your screen - right-click it and choose "exit". Then start the Plex server again from the Start-menu
+- **On Mac:** No idea - you're on your own (and please update this instruction when you have it figured out)
 - **On Ubuntu:** Run the command `sudo service plexmediaserver restart`
 - **On other Linuxes:** Something similar
 
-Testing that it works:
+###Configuring the plug-in
+The plug-in needs to know the IP address of the MythTV backend. To do this, follow this procedure:
 
-- Open you browser to the URL http://your-server-ip:32400/web, and you should see something like this:
+- Open the Plex web client by pointing your web browser at this address:
+      http://your-plex-server-ip:32400/web
+- Start the MythTV plug-in by clicking the MythTV icon
+- Enter the configuration page by clicking the little gear icon in the top-left corner
+- Enter the IP address of your MythTV backend server (note: if you run the Plex server and the MythTV backend on the same machine, you will either have to write 127.0.0.1 or the actual IP address - try it and see which works for you)
 
+###Testing the plug-in
+- Open you browser to the URL http://your-plex-server-ip:32400/web, and you should see something like this:
 [[images/web1.png]]
