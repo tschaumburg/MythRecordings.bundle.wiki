@@ -2,6 +2,8 @@ To be clear: this bundle connects [Plex](http://www.plexapp.com) with [MythTV](h
 
 Once this is achieved, download, install and configure the plug-in.
 
+If you're having problems with the installation, go to the [[Debugging]] page
+
 ### Download the plug-in
 - Go to https://github.com/tschaumburg/MythRecordings.bundle/releases
 - Pick the release you want - probably the newest.
