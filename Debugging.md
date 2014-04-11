@@ -75,7 +75,7 @@ If not
 - **Check the channel configuration:** 
    - Go to http://you-Plex-server-IP:32400/web
    - Open the MythTV channel
-   - Click the settings icon (the little gear icon in the top-right corner)
+   - Click the settings icon (the little white-on-orange gear icon in the top-right corner)
    - Verify that the IP address of the MythTV backend is correctly set
 - **Check the bundle log files:** ...
 
