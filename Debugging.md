@@ -1,0 +1,91 @@
+If you have followed the installation instructions without success, this section will help you pinpoint the problem.
+
+
+###Is Plex properly installed?
+To test this, start your favourite Plex client - in this example, I'll use the web client:
+
+[http://you-plex-server-IP:32400/web](http://you-plex-server-IP:32400/web)
+
+- **Verify that you can stream a movie:** Open the My Movies section and select a movie to play
+- **Verify that you can add a well-known channel plug-in:** Add the Apple Trailers plugin
+- **Verify that you can play a movie through a plug-in:** open the Apple Trailers channel and play a trailer
+
+If you get this far, your Plex installation seems OK.
+
+If not, consult the Plex documentation, wesite and forums to find out what's wrong.
+
+
+###Is MythTV properly installed?
+This can be tested using any of the many available MythTV clients - in this example, I'll use the web client:
+
+[http://.....](http://.....)
+
+- **Verify that you can browse recordings:** ...
+- **Verify that you can play back a recording:** ...
+- **Verify that the MythTV services API is running:** Open the URL 
+     [http://your-mythtv-backend-IP/....](http://your-mythtv-backend-IP/....)
+  You should get a long list of XML data like this:
+     <example>
+
+If you get this far, MythTV is installed OK too.
+
+If not, consult the MythTV documentation.
+
+Note: you should ideally run these tests from the machine running the Plex server (otherwise you won't discover e.g. router problems preventing you Plex server from seing your MythTV backend)
+
+
+###Is the MythTV plugin correctly installed?
+This will test if the MythTV bundle has been downloaded and unpacked in the proper location.
+
+Using the Plex web client (open [http://your-plex-server-IP:32400/web](http://your-plex-server-IP:32400/web)), you should see the MythTV icon under channels:
+
+<img>
+
+If you get this far, your bundle has been correctly unpacked, placed in the proper location, and the Plex server has noticed it (but it hasn't actually run it yet).
+
+If not:
+
+- **Check the installation location:** compare the locatin and directory structure of the installed bundle to other working bundles.
+- **Check ownership and permissions:** Again, compare to other working bundles
+- **Check the Plex server log files:** ....
+- **Check the bundle log files:** .... 
+
+
+###Can the MythTV plug-in run?
+In the Plex web client, click the MythTV icon. You should get an image like this:
+
+<img>
+
+If you get this far, the Plex server is able to run the Python code inside the plug-in bundle (but the plug-in hasn't actually communicated with the MythTV backend yet)
+
+If not
+
+- **Check the bundle log files:** ...
+
+
+###Can the MythTV plug-in communicate with the MythTV backend?
+In the Plex web client, open e.g. "Recordings by date". You should get a view like this:
+
+<img>
+
+If you get this far, the MythTV plugin can communicate with the MythTV backend using the services API.
+
+If not
+
+- **Check the channel configuration:** 
+   - Go to http://you-Plex-server-IP:32400/web
+   - Open the MythTV channel
+   - Click the settings icon (the little gear icon in the top-right corner)
+   - Verify that the IP address of the MythTV backend is correctly set
+- **Check the bundle log files:** ...
+
+
+###Can Plex play the recordings?
+In the "Recordings by date" list opened above, select a recording.
+
+If the recording plays, everything seems to work!
+
+If not
+
+- **Check recordings from other channels:** sometimes (e.g. if you use a HDHomerun tuner) MythTV copies the digital contents verbatim into the recorded .mpg file, without transcoding it. So the playback problem MAY be channel specific
+- **Check the channel log files:** ....
