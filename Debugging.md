@@ -39,7 +39,7 @@ This will test if the MythTV bundle has been downloaded and unpacked in the prop
 
 Using the Plex web client (open [http://your-plex-server-IP:32400/web](http://your-plex-server-IP:32400/web)), you should see the MythTV icon under channels:
 
-(screenshot)
+[[images/web1.png]]
 
 If you get this far, your bundle has been correctly unpacked, placed in the proper location, and the Plex server has noticed it (but it hasn't actually run it yet).
 
@@ -54,7 +54,7 @@ If not:
 ###Can the MythTV plug-in run?
 In the Plex web client, click the MythTV icon. You should get an image like this:
 
-(screenshot)
+[[images/web2.png]]
 
 If you get this far, the Plex server is able to run the Python code inside the plug-in bundle (but the plug-in hasn't actually communicated with the MythTV backend yet)
 
@@ -66,7 +66,7 @@ If not
 ###Can the MythTV plug-in communicate with the MythTV backend?
 In the Plex web client, open e.g. "Recordings by date". You should get a view like this:
 
-(screenshot)
+[[images/web3.png]]
 
 If you get this far, the MythTV plugin can communicate with the MythTV backend using the services API.
 
@@ -81,9 +81,11 @@ If not
 
 
 ###Can Plex play the recordings?
-In the "Recordings by date" list opened above, select a recording.
+In the "Recordings by date" list opened above, select a recording. You should see an image like this:
 
-If the recording plays, everything seems to work!
+[[images/web4.png]]
+
+Click the "Play" button. If the recording plays, everything seems to work!
 
 If not
 
