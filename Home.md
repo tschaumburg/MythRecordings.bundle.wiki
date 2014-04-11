@@ -9,3 +9,5 @@ For a list of the features of the bundle, go to the features page.
 **You want screenshots?** We have screenshots: [[iPad screenshots]], [[Web screenshots]] and [[Android screenshots]]. I've also tested the channel on a Roku 3, but I don't know how to make screenshots of that (short of taking a photo of the TV-screen).
 
 Ready to install? Go to the [[Installation]] page.
+
+If you're having problems with the installation, go to the [[Debugging]] page
