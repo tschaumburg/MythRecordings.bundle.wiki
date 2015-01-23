@@ -4,10 +4,10 @@ This bundle is a plug-in for the Plex Media Server, which is available at [plexa
 
 The MythRecordings bundle allows Plex users to browse and play back TV recordings made by a MythTV server. If you don't know what MythTV is, go to [MyhtTV.org] (http://mythtv.org) and learn.
 
-For a list of the features of the bundle, go to the features page.
+For a list of the **features of MythRecordings**, go to the [[Features]] page.
 
 **You want screenshots?** We have screenshots: [[iPad screenshots]], [[Web screenshots]] and [[Android screenshots]]. I've also tested the channel on a Roku 3, but I don't know how to make screenshots of that (short of taking a photo of the TV-screen).
 
-Ready to install? Go to the [[Installation]] page.
+**Ready to install**? Go to the [[Installation]] page.
 
-If you're having problems with the installation, go to the [[Debugging]] page
+**If you're having problems** with the installation, go to the [[Debugging]] page
