@@ -7,25 +7,20 @@ Plex is a popular media-server with a multitude of clients for PCs, Macs, mobile
 MythRecordings brings these two worlds together: it lets you browse and watch your recordings (using the rich meta-data provided by MythTV) from any of the many Plex clients (giving you all the Plex features you love, including remote and offline viewing)
 
 ##Opening the MythRecordings channel
-If you have installed the plug-in correctly, you will see this icon in the list of installed channels:
+
+Assuming that you have installed the MythRecordings plug-in as described in [[Installation|Installation]], you will see this icon in the list of installed channels:
 
 fig
 
-When you open the channel, it will first check that it can connect to your MythTV server. If it can not, you will see this error message:
+When you open the channel, you can choose between different ways of browsing you recordings:
 
 fig
 
-If this happens, go to the trouble-shooting page
-
-Once you have configured the connection to your MythTV server, the plug-in will offer you a number of different ways to browse you recordings:
-
-fig
-
-All the required information about the recordings is supplied by the MythTV server (which in most cases got it from the EPG provider you configured - but that's a MythTV setup issue)
+All these are just different ways of organizing the recordings, based on the meta-data managed by MythTV. We'll go through each below
 
 ##Browsing by recording date
 
-This lists all the recordings by recording date, newest first:
+One of the simplest pieces of meta-data maintained by MythTV is the date and time that a recording was made. The "by-recording date" icon will list all recordings by recording date, newest first:
 
 fig
 
