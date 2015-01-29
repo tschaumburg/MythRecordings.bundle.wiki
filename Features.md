@@ -57,7 +57,7 @@ If this happens to you, you can clean it up using the settings described on the 
 
 # What MythRecordings can NOT do
 
-## You can not use MythRecordings to watch live TV through Plex.
+## You cannot watch live TV.
 I know MythTV can do that - but the feature is not available through the MythTV services API, which is the interface MythRecordings uses to soeak with MythTV. Yet, at least - someone may add them some day.
 
 
