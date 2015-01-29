@@ -1,4 +1,4 @@
-The MythRecordings plug-in for Plex allows you to watch recordings made on your MythTV server using Plex.
+The MythRecordings plug-in for Plex lets you watch MythTV recordings using Plex.
 
 If you have installed the plug-in correctly, you will see this icon in the list of installed channels:
 
