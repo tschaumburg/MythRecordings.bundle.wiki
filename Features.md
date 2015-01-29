@@ -20,22 +20,26 @@ All these are just different ways of organizing the recordings, based on the met
 
 ##Browsing by recording date
 
-One of the simplest pieces of meta-data maintained by MythTV is the date and time that a recording was made. The "by-recording date" icon will list all recordings by recording date, newest first:
+One of the simplest pieces of meta-data maintained by MythTV is the date and time that a recording was made.
+
+The "By recording date" icon will list all recordings by recording date, newest first:
 
 fig
 
 
 ##Browsing by title
 
-This lists all the recordings by title, as supplied by MythTV (MythTV originally got it from your EPG-provider, but that's a MythTV issue).
+MythTV knows the title of every TV programme it has recorded. It gets it either from online programme guides, or by reading schedule data embedded in you digital TV signal - but that's a MythTV subject.
+
+The "By title" icon sorts the recordings alphabetically by this title:
 
 fig
 
-If several recordings with the same title exist, the plug-in will assume that they are episodes of a series, and will group them in a sub-screen:
+If several recordings have the same title, the plug-in will assume that they are episodes of a series, and will group them together as a single entry:
 
 fig
 
-Opening that sub-screen will list the episodes:
+Opening that entry will list the episodes, sorted by recording date:
 
 fig
 
@@ -44,28 +48,31 @@ Note: The way series are detected and handled can be configured quite a bit - se
 
 ##Browsing by category
 
-This will group the recordings according to their category, as supplied by MythTV:
+MythTV also collects information about the category - sports, drama, childrens TV, etc. - of each recording.
+
+The "By category" icons sorts the recordings by their category:
 
 fig
 
-If you select one of the categories, the channel will list all the matching recordings exactly as described in the "By title" section above
+If you select one of the categories, the MythRecordings will list all the recordings in that category - by title, exactly as described in the "By title" section above
 
-Because MythTV receives the category information from the EPG provider (which again probably got it from the individual TV channels), the
-categories are often not very consistent - one channel has a category "Children", which is called "Kids" by another and "Kinder" by a third.
-
-If this happens to you, you can clean it up using the settings described on the configuration page
-
+fig
 
 ##What you can NOT do with MythRecordings
+There are a number of things that MythRecordings can not do - and we might as well get them out of the way now.
 
 ###Watch live TV.
-I know MythTV can do that - but the feature is not available through the MythTV services API, which is the interface MythRecordings uses to soeak with MythTV. Yet, at least - someone may add them some day.
+This is by far the most requested feature, but it cannot be done (easily, at least).
+
+I know the MythTV frontend can do that - but the feature is not available through the MythTV services API, which is the interface MythRecordings uses to communicate with MythTV.
+
+MythTV being open source, nothing is stopping a clever programmer from adding live TV to the MythTV Services API. Maybe you could do it? 
 
 
 ###Schedule recordings
-The user interface primitives provided by the Plex platform are just too...primitive for a usable EPG interface. 
+The user interface primitives provided by the Plex platform are just too...primitive for a usable EPG interface. And I don't see that changing anytime soon.
 
-Instead, there are many ways to do this that are much better than anything I could achieve: the full MythTV fromtend, the web interface - and my personal favourite: the torc app for iPad (yes, it costs money - a few dollars, I think)
+Instead, there are many easy and much better ways to schedule recordings: the full MythTV frontend, the web interface - and my personal favourite: the torc app for iPad (yes, it costs money - a few dollars, I think)
 
 
 ###Delete recordings
