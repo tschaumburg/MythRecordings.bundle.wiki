@@ -1,6 +1,12 @@
 The MythRecordings plug-in for Plex lets you watch MythTV recordings using Plex.
 
-##Starting the plug-in
+MythTV is a feature-rich system which not only records TV, but also collects and manages a wealth of information about these recordings: title, descriptions, recording date and status.
+
+Plex is a popular media-server with a multitude of clients for PCs, Macs, mobile phones (both iOS, Android and even Windows Phone) and tablets. It allows viewing video when you're at home near your Plex server, remotely when you're away - and even off-line when you're travelling.
+
+MythRecordings brings these two worlds together: it lets you browse and watch your recordings (using the rich meta-data provided by MythTV) from any of the many Plex clients (giving you all the Plex features you love, including remote and offline viewing)
+
+##Opening the MythRecordings channel
 If you have installed the plug-in correctly, you will see this icon in the list of installed channels:
 
 fig
