@@ -15,6 +15,7 @@ Once you have configured the connection to your MythTV server, the plug-in will 
 
 fig
 
+All the required information about the recordings is supplied by the MythTV server (which in most cases got it from the EPG provider you configured - but that's a MythTV setup issue)
 
 # By recording date
 
