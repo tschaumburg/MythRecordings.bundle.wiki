@@ -108,8 +108,6 @@ But if MythTV does not have any series metadata, the MythRecordings plug-in will
 
 in MythRecordings.bundle/Contents/Resources.
 
-Note that this is experimental (in fact, it is left over from before I realized MythTV could provide series metadata too),
-so it'll probably disappear without warning. Use the approach described in [[MythTV series metadata|#MythTV_series_metadata]] instead
 
 ##MythTV series metadata
 
