@@ -23,6 +23,7 @@ This can be tested using any of the available MythTV clients, including the cano
 - **Verify that the MythTV services API is running:** Open the URL 
      [http://your-mythtv-backend-IP:6544/Dvr/GetRecordedList]
   You should get a long list of XML data like this:
+
     <ProgramList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" serializerVersion="1.1">
        <StartIndex>0</StartIndex>
        <Count>955</Count>
