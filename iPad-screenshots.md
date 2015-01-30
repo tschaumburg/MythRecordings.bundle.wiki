@@ -1,6 +1,6 @@
 This is the Plex main page on the iPad - you'll notice the "MythTV recordings" icon under channels:
 
-[[images/iPad1.png]]
+[[images/iPad1.PNG]]
 
 Here's what you see when you open the channel - you get the choice between listing recordings by title, category or recording date:
 [[images/iPad2.png]]
