@@ -4,7 +4,7 @@ There are a number of ways you can customize the appearance and behaviour of the
 
 The channel settings can be viewed and edited by clicking the "Preferences" icon on the start page:
 
-fig
+[[images/Customization/Preferences.png]]
 
 ###MythTV server address
 The most basic configuration is the hostname or IP address of the MythTV server.
@@ -15,11 +15,11 @@ left at the default 6544, unless you've done some active tinkering with your Myt
 Whenever you change and save any settings, the MythRecordings plugin will test that it can reach the
 MythTV server using the provided host-and-port. If it fails, you'll see a message box like this:
 
-fig
+[[images/Customization/Preferences_NoConnection.png]]
 
 It will also retrieve the version number of the MythTV server, and warn you if it's unsupported:
 
-fig
+[[images/Customization/Preferences_VersionMismatch.png]]
 
 
 ###Cache time
