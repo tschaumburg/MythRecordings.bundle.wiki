@@ -26,6 +26,16 @@ The "By recording date" icon will list all recordings by recording date, newest 
 
 [[images/Features/ByDate.png]]
 
+All the information you see about recordings - recording date, title, description, even the screenshot from the recording - are provided directly by MythTV.
+
+(Even the "STILL RECORDING" warning derives from MythTV metadata - there are also warnings telling you if the recording missed the start or end of the program)
+
+###Opening a recording
+Opening a recording works a little differently on different clients. On most clients, you click or double-click on the recording entry, and you get to the recording screen, where you can click the play button:
+
+[[images/Features/RecordingDetails.png]]
+
+Once you press the "play" button, things should work pretty much like you're used to in Plex (pause, seek forwards/backwards, etc.)
 
 ##Browsing by title
 
@@ -89,3 +99,11 @@ So instead, use the MythTv frontend, the web interface or torc to delete your re
 What I mean is: when you have watched an entire recording using MythRecordings, it will still show as "not watched" in MythTV.
 
 This is because that feature is missing in the MythTV services API, and there's no obvious way to implement it in the plug-in
+
+
+### Choose alternative soundtracks or optional subtitles
+In countries where DVB TV is transmitted with alternative languages or optional subtitles, users have reported that this extra info is stripped away (at least cannot be selected).
+
+This feature is not used where I live, so I haven't had the opportunity to test it.
+
+But from the error reports it looks like MythTV (or the DVB tuner used) strips away these extra channels.
