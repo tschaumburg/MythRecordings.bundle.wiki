@@ -1,5 +1,3 @@
-Programmer customization
-
 This page describes customizations that require you to edit the source code in MythRecordings.bundle/Contents/Code/__init__.py 
 (see [[How do I find the Plug-Ins folder?|https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-]])
 
