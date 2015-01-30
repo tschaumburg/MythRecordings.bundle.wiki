@@ -21,9 +21,29 @@ This can be tested using any of the available MythTV clients, including the cano
 - **Verify that you can browse recordings:** ...
 - **Verify that you can play back a recording:** ...
 - **Verify that the MythTV services API is running:** Open the URL 
-     [http://your-mythtv-backend-IP/....](http://your-mythtv-backend-IP/....)
+     [http://your-mythtv-backend-IP:6544/Dvr/GetRecordedList]
   You should get a long list of XML data like this:
-     <example>
+    <ProgramList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" serializerVersion="1.1">
+       <StartIndex>0</StartIndex>
+       <Count>955</Count>
+       <TotalAvailable>955</TotalAvailable>
+       <AsOf>2015-01-30T20:42:39Z</AsOf>
+       <Version>0.27.20140323-1</Version>
+       <ProtoVer>77</ProtoVer>
+       <Programs>
+          <Program>
+             <StartTime>2012-03-31T13:41:56Z</StartTime>
+             <EndTime>2012-03-31T14:00:00Z</EndTime>
+             <Title>Unknown</Title>
+             <SubTitle/>
+             <Category/>
+             <CatType/>
+             <Repeat>false</Repeat>
+             <VideoProps>0</VideoProps>
+             <AudioProps>0</AudioProps>
+             <SubProps>0</SubProps>
+             <SeriesId/>
+             ...
 
 If you get this far, MythTV is installed OK too.
 
