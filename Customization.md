@@ -89,12 +89,12 @@ They contain the icons and backgrounds for the different browsing options availa
 ###Dynamic image set
 The resource directory can also contain two image files for each category displayed when you browse by-category:
 
-CategoryIcon_Xxx.png
-CategroyBackground_Xxx.png
+    CategoryIcon_Xxx.png
+    CategoryBackground_Xxx.png
 
 The Xxx should be the camel-cased version of the category name (i.e. "true crime" becomes "TrueCrime")
 
-As of this writing, the plug-in contains images for the categories Children, Documentary, Series, Entertainment and Uncategorized - but
+As of this writing, the plug-in contains images for the categories Children, Documentary, Series, Entertainment, Movies, News, Sport and Uncategorized - but
 you'll probably want to add your own.
 
 ###Experimental: series icons
