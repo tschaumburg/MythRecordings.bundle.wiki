@@ -7,12 +7,12 @@ To test this, start your favourite Plex client - in this example, I'll use the w
 [http://you-plex-server-IP:32400/web](http://you-plex-server-IP:32400/web)
 
 - **Verify that you can stream a movie:** Open the My Movies section and select a movie to play
-- **Verify that you can add a well-known channel plug-in:** Add the Apple Trailers plugin
-- **Verify that you can play a movie through a plug-in:** open the Apple Trailers channel and play a trailer
+- **Verify that you can add a well-known channel plug-in:** Add the Apple Movie Trailers plugin
+- **Verify that you can play a movie through a plug-in:** open the Apple Movie Trailers channel and play a trailer
 
 If you get this far, your Plex installation seems OK.
 
-If not, consult the Plex documentation, wesite and forums to find out what's wrong.
+If not, consult the Plex documentation, website and forums to find out what's wrong.
 
 
 ###Is MythTV properly installed?
