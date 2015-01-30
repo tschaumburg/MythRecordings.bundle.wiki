@@ -10,11 +10,11 @@ MythRecordings brings these two worlds together: it lets you browse and watch yo
 
 Assuming that you have installed the MythRecordings plug-in as described in [[Installation|Installation]], you will see this icon in the list of installed channels:
 
-fig
+[[images/Features/ChannelList.png]]
 
 When you open the channel, you can choose between different ways of browsing you recordings:
 
-fig
+[[images/Features/StartPage.png]]
 
 All these are just different ways of organizing the recordings, based on the meta-data managed by MythTV. We'll go through each below
 
@@ -24,7 +24,7 @@ One of the simplest pieces of meta-data maintained by MythTV is the date and tim
 
 The "By recording date" icon will list all recordings by recording date, newest first:
 
-fig
+[[images/Features/ByDate.png]]
 
 
 ##Browsing by title
@@ -33,15 +33,15 @@ MythTV knows the title of every TV programme it has recorded. It gets it either 
 
 The "By title" icon sorts the recordings alphabetically by this title:
 
-fig
+[[images/Features/ByTitle1.png]]
 
 If several recordings have the same title, the plug-in will assume that they are episodes of a series, and will group them together as a single entry:
 
-fig
+[[images/Features/ByTitle2.png]]
 
 Opening that entry will list the episodes, sorted by recording date:
 
-fig
+[[images/Features/ByTitle3.png]]
 
 Note: The way series are detected and handled can be configured quite a bit - see the configuration page
 
@@ -52,11 +52,11 @@ MythTV also collects information about the category - sports, drama, childrens T
 
 The "By category" icons sorts the recordings by their category:
 
-fig
+[[images/Features/ByCategory1.png]]
 
 If you select one of the categories, the MythRecordings will list all the recordings in that category - by title, exactly as described in the "By title" section above
 
-fig
+[[images/Features/ByCategory2.png]]
 
 ##What you can NOT do with MythRecordings
 There are a number of things that MythRecordings can not do - and we might as well get them out of the way now.
