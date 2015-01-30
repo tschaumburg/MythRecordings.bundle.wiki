@@ -105,3 +105,10 @@ Note that this is experimental (in fact, it is left over from before I realized 
 so it'll probably disappear without warning. Use the approach described in [[MythTV series metadata|#MythTV_series_metadata]] instead
 
 ##MythTV series metadata
+
+### More...
+
+If you're a seasoned (or fearless) Python programmer, you can naturally change every detail of this plug-ins behaviour.
+
+If you're not, but you're still comfortable doing minor edits in source code, the [[Programmer customization|Programmer-customization]] 
+page will describe a number of further customizations you can make
