@@ -24,26 +24,26 @@ This can be tested using any of the available MythTV clients, including the cano
      [http://your-mythtv-backend-IP:6544/Dvr/GetRecordedList]
   You should get a long list of XML data like this:
 
-    &lt;ProgramList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" serializerVersion="1.1">
-       <StartIndex>0</StartIndex>
-       <Count>955</Count>
-       <TotalAvailable>955</TotalAvailable>
-       <AsOf>2015-01-30T20:42:39Z</AsOf>
-       <Version>0.27.20140323-1</Version>
-       <ProtoVer>77</ProtoVer>
-       <Programs>
-          <Program>
-             <StartTime>2012-03-31T13:41:56Z</StartTime>
-             <EndTime>2012-03-31T14:00:00Z</EndTime>
-             <Title>Unknown</Title>
-             <SubTitle/>
-             <Category/>
-             <CatType/>
-             <Repeat>false</Repeat>
-             <VideoProps>0</VideoProps>
-             <AudioProps>0</AudioProps>
-             <SubProps>0</SubProps>
-             <SeriesId/>
+    &lt;ProgramList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.0" serializerVersion="1.1"&gt;
+       &lt;StartIndex&gt;0&lt;/StartIndex&gt;
+       &lt;Count&gt;955&lt;/Count&gt;
+       &lt;TotalAvailable&gt;955&lt;/TotalAvailable&gt;
+       &lt;AsOf&gt;2015-01-30T20:42:39Z&lt;/AsOf&gt;
+       &lt;Version&gt;0.27.20140323-1&lt;/Version&gt;
+       &lt;ProtoVer&gt;77&lt;/ProtoVer&gt;
+       &lt;Programs&gt;
+          &lt;Program&gt;
+             &lt;StartTime&gt;2012-03-31T13:41:56Z&lt;/StartTime&gt;
+             &lt;EndTime&gt;2012-03-31T14:00:00Z&lt;/EndTime&gt;
+             &lt;Title&gt;Unknown&lt;/Title&gt;
+             &lt;SubTitle/&gt;
+             &lt;Category/&gt;
+             &lt;CatType/&gt;
+             &lt;Repeat&gt;false&lt;/Repeat&gt;
+             &lt;VideoProps&gt;0&lt;/VideoProps&gt;
+             &lt;AudioProps&gt;0&lt;/AudioProps&gt;
+             &lt;SubProps&gt;0&lt;/SubProps&gt;
+             &lt;SeriesId/&gt;
              ...
 
 If you get this far, MythTV is installed OK too.
