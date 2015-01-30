@@ -16,9 +16,7 @@ If not, consult the Plex documentation, website and forums to find out what's wr
 
 
 ###Is MythTV properly installed?
-This can be tested using any of the many available MythTV clients - in this example, I'll use the web client:
-
-[http://.....](http://.....)
+This can be tested using any of the available MythTV clients, including the canonical MythTV frontend application
 
 - **Verify that you can browse recordings:** ...
 - **Verify that you can play back a recording:** ...
