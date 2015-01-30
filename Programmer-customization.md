@@ -52,13 +52,13 @@ If any of these strings appear in a title, it is split there: the first part bec
 
 Using our example from before, 
 
->> Title:    "CSI - Helpless"
->> Subtitle: "American series from 2014"
+	Title:    "CSI - Helpless"
+	Subtitle: "American series from 2014"
 
 is changed to
 
->> Title:    "CSI"
->> Subtitle: "Helpless - American series from 2014"
+	Title:    "CSI"
+	Subtitle: "Helpless - American series from 2014"
 
 However, in case there are titles we don't want to split, we add entries to TITLE_NOSPLITTERS:
 
