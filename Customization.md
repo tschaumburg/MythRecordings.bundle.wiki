@@ -101,10 +101,10 @@ you'll probably want to add your own.
 As described in the [Features|Features] section, recordings with the same title will be grouped together as a series, and the series will
 be given an icon and a background supplied by MythTV.
 
-But if MythTV does not have any series metadata, the MythRecordings plug-in will as a fallback look for images called
+But if MythTV does not have any series metadata, the MythRecordings plug-in will as a fallback look use the image files
 
-...
-...
+    unknown-series-background.png
+    unknown-series-icon.png
 
 in MythRecordings.bundle/Contents/Resources.
 
