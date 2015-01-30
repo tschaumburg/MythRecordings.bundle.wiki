@@ -75,7 +75,14 @@ Most of these can be found in the directory MythRecordings.bundle/Contents/Resou
 ###Static image set
 The resource directory should always contain the following image files:
 
-...
+    mythtv-background.png
+    by-category-background.png
+    by-category-icon.png
+    by-date-background.png
+    by-date-icon.png
+    by-name-background.png
+    by-name-icon.png
+    icon-prefs.png
 
 They contain the icons and backgrounds for the different browsing options available on the start page.
 
