@@ -9,6 +9,9 @@ even think of using Word or Write or some other prettifying editor).
 But some coding experience is probably needed - and you need to be willing to go through the 
 [[channel logs|https://support.plex.tv/hc/en-us/articles/201106148-Channel-Log-Files]].
 
+If you're not comfortable with this, there's still quite a lot of customization you can do - see
+[Customization|Customization]]
+
 ###Category aliases
 
 When you browse your recordings by-category, you rely on your schedule provider supplying a
