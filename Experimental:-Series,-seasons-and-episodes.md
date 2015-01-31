@@ -35,4 +35,34 @@ MythTV fundamentally relies on having advance information about the TV schedules
 
 The standards for EPG information (eg. XMLTV) let the EPG provider supply unambiguous series, season and episode identification when a series episode appears in the schedule. This allows MythTV to look up metadata information much more reliably.
 
-In the US, it is my strong impression that this information is filled out correctly and consistently. Outside the US (at least in Europe), this is not the case - meaning that MythTV needs a lot of hand-holding
+In the US, it is my strong impression that this information is filled out correctly and consistently. Outside the US (at least in Europe), this is not the case - meaning that MythTV needs a lot of hand-holding.
+
+##MythTV and series
+MythTV recordings are scheduled using _recording rules_.
+
+Everything from a simple "just record this once" to comprehensive "record everything with this title at any time, on any channel - but eliminate duplicates by looking at the subtitle and description" is a recording rule.
+
+I have for instance set a recording rule to record every program with the title "CSI: New York" - which just happens to be a series.
+
+Other people have probably done the same, so in recent versions (since 0.25?), it has been possible to assign a series ID (and _inetref_ in MythTV terms) to a recording rule.
+
+MythTV will then retrieve series meta-data - at present only images, it appears - from tmdb or thetvdb.
+
+So the practical MythTV definition of a series is "if a recording rule has an inetref, every recording made using that rule is an episodes of that series".
+
+When a client - such as MythRecordings - retrieves a list of recordings using the MythTV Services API, every recording that is part of a MythTV series is annotated with
+
+- inetref: the inetref of the recording rule that scheduled this recording
+- images: any images (fanart) that MythTV has retrieved for this inetref
+
+## Matching the two definitions of a series
+Given that MythRecordings and MythTV have different definitions of a series, matching the two takes a little work.
+
+Basically, MythRecordings will use its own definition to group the recordings together in subfolders.
+
+In order to get metadata, however, MythTVs series concept is used as follows: MythRecordings finds the first recording in the subfolder that has series metadata, and then uses that.
+
+##Discussion
+Looking back, I'd probably have preferred to just reuse the MythTV series handling, i.e. group everything with the same inetref together - that would avoid the potential mismatches mentioned above.
+
+This being experimental, I'll probably do that any day...
