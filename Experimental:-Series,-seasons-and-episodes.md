@@ -17,7 +17,9 @@ Unfortunately, it quickly turned out that the titles and subtitles of series wer
 
 For instance, episodes 8 of season 14 of the series "CSI" _should_ have title "CSI" and subtitle "Helpless" - instead it's given title "CSI - Helpless" and subtitle "American series from 2014".
 
-This is fixed by looking for "title splitters" such as "-" in the title. If they're found, everything after the splitter is moved to the subtitle.
+The problem is in the EPG data that MythTV receives (see the EPG section below), but it still needs fixing.
+
+The quick fix is to look for "title splitters" such as "-" in the title. If they're found, everything after the splitter is moved to the subtitle.
 
 Using our example from before, 
 
