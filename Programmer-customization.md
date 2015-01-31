@@ -50,7 +50,7 @@ Thsese are defined the TITLE_SPLITTERS list:
 
 You can add to or remove from the list as you want - the above works for me.
 
-In cases where we don't want the title splitting to take place, we add entries to TITLE_NOSPLITTERS:
+For exceptional cases where we _don't_ want the title splitting to take place, we add entries to TITLE_NOSPLITTERS:
 
 	TITLE_NOSPLITTERS = ["^CSI: New York"]
 
