@@ -98,7 +98,7 @@ As of this writing, the plug-in contains images for the categories Children, Doc
 you'll probably want to add your own.
 
 ###Experimental: series icons
-As described in the [[Experimental: Series, seasons and episodes|Experimental__Series__seasons_and_episodes]] section, recordings with the same title will be grouped together as a series, and the series will
+As described in the [[Experimental: Series, seasons and episodes|Experimental:-Series,-seasons-and-episodes]] section, recordings with the same title will be grouped together as a series, and the series will
 be given an icon and a background supplied by MythTV.
 
 But if MythTV does not have any series metadata, the MythRecordings plug-in will as a fallback look use the image files
