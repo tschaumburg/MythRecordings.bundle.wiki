@@ -42,31 +42,13 @@ The uppercase strings will be passed through localization before being presented
 
 ###Experimental: Title split
 
-Another annoying deficiency in the schedule data is the title/subtitle confusion.
+As described in [[Experimental: Series, seasons and episodes|Experimental:-Series,-seasons-and-episodes#fixing-the-titlesubtitle-mix-up]], sometimes the title of a recording needs fixing up, using "title splitter".
 
-For instance, episodes 8 of season 14 of the series "CSI" should have title "CSI" and subtitle "Helpless"
-- instead it's given title "CSI - Helpless" and subtitle "American series from 2014".
-
-This means that eoisodes of CSI will not be grouped together as a series (because they have different titles).
-
-Fixing this is a fiddly, experimental thing - as soon as I come up with something better it'll go away.
-But here's how it is now, warts and all:
-
-To fix the title/subtitle mess, I've defined the TITLE_SPLITTERS list:
+Thsese are defined the TITLE_SPLITTERS list:
 
 	TITLE_SPLITTERS = ['-', ':']
 
-If any of these strings appear in a title, it is split there: the first part becomes the title, the second part is added to any existing subtitle.
-
-Using our example from before, 
-
-	Title:    "CSI - Helpless"
-	Subtitle: "American series from 2014"
-
-is changed to
-
-	Title:    "CSI"
-	Subtitle: "Helpless - American series from 2014"
+You can add to or remove from the list as you want - the above works for me.
 
 However, in case there are titles we don't want to split, we add entries to TITLE_NOSPLITTERS:
 
