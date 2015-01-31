@@ -44,7 +44,8 @@ Everything from a simple "just record this once" to comprehensive "record everyt
 
 I have for instance set a recording rule to record every program with the title "CSI: New York" - which just happens to be a series.
 
-Other people have probably done the same, so in recent versions (since 0.25?), it has been possible to assign a series ID (and _inetref_ in MythTV terms) to a recording rule.
+Other people have probably done the same, so in recent versions (since 0.25?), it has been possible to assign a series ID (and _inetref_ in MythTV terms) to a recording rule - see 
+[[Picking Artwork for Your Recording Rules|http://www.mythtv.org/wiki/Enhancing_Recordings_with_Metadata_Lookup#Picking_Artwork_for_Your_Recording_Rules]]
 
 MythTV will then retrieve series meta-data - at present only images, it appears - from tmdb or thetvdb.
 
