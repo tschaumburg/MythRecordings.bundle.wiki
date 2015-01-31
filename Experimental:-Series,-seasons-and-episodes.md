@@ -10,6 +10,27 @@ So I decided that when listing by title, everything with the same title would go
 
 This is the history behind the MythRecordings definition of a series: "recordings with the same title are considered episodes of a series of that name". The subtitles would then be used as episode names.
 
+###Fixing the title/subtitle mix-up
+It quickly turned out that the titles and subtitles of series were sometimes mixed up.
+
+For instance, episodes 8 of season 14 of the series "CSI" _should_ have title "CSI" and subtitle "Helpless" - instead it's given title "CSI - Helpless" and subtitle "American series from 2014".
+
+This is fixed by looking for "title splitters" such as "-" in the title. If they're found, everything after the splitter is moved to the subtitle.
+
+Using our example from before, 
+
+	Title:    "CSI - Helpless"
+	Subtitle: "American series from 2014"
+
+is changed to
+
+	Title:    "CSI"
+	Subtitle: "Helpless - American series from 2014"
+
+The set of title splitters is currently "-" and ":".
+
+This is fiddly - sometimes a title actually _should_ include a splitter ("CSI: New York", for instance), so we need to define a set of exceptions too - and I'm not very happy with it, to be honest. See the discussion at the end of this page.
+
 ##The US series/season/episode concept
 
 In the US, there has for decades been a tradition for long-running series, which were divided into _seasons_ (traditionally one per year), each typically consisting of around 26 _episodes_. The history and rationale for this is described in 
