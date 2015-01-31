@@ -108,35 +108,6 @@ But if MythTV does not have any series metadata, the MythRecordings plug-in will
 
 in MythRecordings.bundle/Contents/Resources.
 
-
-##MythTV series metadata
-
-MythTV defines a series as "recordings scheduled by the same recording rule".
-
-Since all recordings are scheduled by a recording rule (a "just this once" recording
-is also a recording rule), everything is really a series to MythTV.
-
-But MythRecordings has its own definition of a series ("a group of recordings with the same title"), so we don't care about this 
-peculiarity...
-
-###MythTV: adding metadata to a series
-
-Using the MythTV frontend, you can add metadata to a series, as described in 
-[[Picking Artwork for Your Recording Rules|http://www.mythtv.org/wiki/Enhancing_Recordings_with_Metadata_Lookup#Picking_Artwork_for_Your_Recording_Rules]]
-
-Where I'm from, there's no established definition of (or tradition for) seasons and 
-episodes, and EPG providers don't include that sort of info, so automatic metadata
-lookup doesn't work for me - but if you're living in the US, I think it'll work great
-for you.
-
-The rest of us will just have to use the manual process in MythTV, until our local
-networks get plugged into the 21st century
-
-###MythRecordings: using the series artwork
-
-Once you've got MythTV configured, the rest should work automatically: once MythRecordings
-has identified a series, it'll see if any of the recorded episodes have series 
-artwork defined - and if so, it will use it.
 ## More...
 
 If you're a seasoned (or fearless) Python programmer, you can naturally change every detail of this plug-ins behaviour.
