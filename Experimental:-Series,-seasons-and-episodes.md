@@ -10,8 +10,10 @@ So I decided that when listing by title, everything with the same title would go
 
 This is the history behind the MythRecordings definition of a series: "recordings with the same title are considered episodes of a series of that name". The subtitles would then be used as episode names.
 
+This usually works fine.
+
 ###Fixing the title/subtitle mix-up
-It quickly turned out that the titles and subtitles of series were sometimes mixed up.
+Unfortunately, it quickly turned out that the titles and subtitles of series were sometimes mixed up.
 
 For instance, episodes 8 of season 14 of the series "CSI" _should_ have title "CSI" and subtitle "Helpless" - instead it's given title "CSI - Helpless" and subtitle "American series from 2014".
 
