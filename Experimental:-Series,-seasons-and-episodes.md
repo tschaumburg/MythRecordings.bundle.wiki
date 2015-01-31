@@ -1,3 +1,6 @@
+_**Warning:** The concept of series in MythRecordings is experimental, and may change (or go away entirely) without warning._
+
+Because this is an experimental feature, it is switched off by default. Go to the [[Preferences|Customization#channel-settings]] to switch it on.
 
 ##MythRecordings and series
 
