@@ -25,13 +25,17 @@ So you'll end up with lots of essentially synonymous categories ("children", "ki
 fragmenting your category view.
 
 The solution is to find the CategoryAliases definition:
-
-	ReadableKeyNames = \
-	    {
-	        "Recording/RecGroup": L2("RECORDING_GROUP"),
-	        "Channel/ChannelName": L2("CHANNEL_NAME"),
-	        "StartTime": L2("RECORDING_DATE")
-	    }
+	
+    CategoryAliases = \
+	[
+		["SERIES", "Series", "series", "serie"],
+		["CHILDREN", "Children", "kids"], 
+		["DOCUMENTARY", "documentary", "educational"], 
+		["ENTERTAINMENT", "Entertainment", "entertainment"], 
+		["MOVIES", "Movie", "movie", "film", "Film", "drama", "Drama"], 
+		["SPORT", "Sport", "sport", "Football", "football", "Fodbold", "fodbold"], 
+		["UNCATEGORIZED", "Uncategorized", "", "Ukategoriseret"]
+	]
 
 The uppercase strings will be passed through localization before being presented to the user.
 
