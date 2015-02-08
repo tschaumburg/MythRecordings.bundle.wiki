@@ -8,7 +8,7 @@ MythRecordings brings these two worlds together: it lets you browse and watch yo
 
 ##Opening the MythRecordings channel
 
-Assuming that you have installed the MythRecordings plug-in as described in [[Installation|Installation]], you will see this icon in the list of installed channels:
+Assuming that you have installed the MythRecordings plug-in as described in [[Installation|Installation]], you will see the MythTV icon in the list of installed channels:
 
 [[images/Features/ChannelList.png]]
 
