@@ -39,9 +39,7 @@ Once you press the "play" button, things should work pretty much like you're use
 
 ##Browsing by title
 
-MythTV knows the title of every TV programme it has recorded. It gets it either from online programme guides, or by reading schedule data embedded in you digital TV signal - but that's a MythTV subject.
-
-The "By title" icon sorts the recordings alphabetically by this title:
+MythTV knows the title of every TV programme it has recorded. The "By title" icon sorts the recordings alphabetically by this title:
 
 [[images/Features/ByTitle1.png]]
 
