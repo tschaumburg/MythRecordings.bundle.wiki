@@ -83,7 +83,9 @@ So I've added the following entry to the title split exemptions file:
 
 ###Adding browse-by subchannels
 
-At the time of this writing, there are 3 main ways of browsing recordings: by-title, ny-recording-date and by-category.
+At the time of this writing, there are 3 main ways of browsing recordings: by-title, by-recording-date and by-category. Changing this requires you to edit the actual python source code in
+
+    MythRecordings.bundle/Contents/Code/__init__.py 
 
 You can add new browse-by methods by adding code snippets like the one for by-category:
 
@@ -96,8 +98,7 @@ You can add new browse-by methods by adding code snippets like the one for by-ca
         )
     )
 
-In the groupByList, you put the property that each level should be grouped by. In this example, first by Category, then by Title.
-The property names must be XPATH expressions.
+In the groupByList, you put the name of the property that each level should be grouped by. In this example, first by Category, then by Title. The property names must be XPATH expressions.
 
 You can also define a (localized) title, an icon and a background image.
 
