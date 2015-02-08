@@ -24,7 +24,11 @@ and they don't try to harmonize the categories.
 So you'll end up with lots of essentially synonymous categories ("children", "kids", "børn", "barn", "Childrens entertainment", ...),
 fragmenting your category view.
 
-The solution is to find the CategoryAliases definition:
+In order to fold all these synonyms intoa single category, the plugin looks in the file
+
+    MythRecordings.bundle/Contents/Resources/CategoryAliases.json
+
+This file contains a list of each group of synonyms (in JSON notation):
 	
     CategoryAliases = \
 	[
@@ -37,7 +41,11 @@ The solution is to find the CategoryAliases definition:
 		["UNCATEGORIZED", "Uncategorized", "", "Ukategoriseret"]
 	]
 
-The uppercase strings will be passed through localization before being presented to the user.
+Every time the plugin receives a category name from MythTV, it will see if it appears in any of the synonym lists - and if it does, it will be replaced by the first member in the list.
+
+For instance, if MythTV says that a recording belongs to the "Football" category, it will be put in the "SPORT" category.
+
+You can edit this file to match the categories your MythTV server throws at you.
 
 
 ###Experimental: Title split
