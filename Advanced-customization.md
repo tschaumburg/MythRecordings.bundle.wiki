@@ -2,7 +2,7 @@ This page describes customizations that require you to edit the source code in
 
     MythRecordings.bundle/Contents/Code/__init__.py 
 
-(see [[How do I find the Plug-Ins folder?|https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-]])
+or other files in the plug-in folder (see [[How do I find the Plug-Ins folder?|https://support.plex.tv/hc/en-us/articles/201106098-How-do-I-find-the-Plug-Ins-folder-]])
 
 It doesn't require you to be a seasoned Python programmer, and all you need is a text editor (notepad, gedit,... - don't 
 even think of using Word or Write or some other prettifying editor).
