@@ -30,15 +30,14 @@ In order to fold all these synonyms intoa single category, the plugin looks in t
 
 This file contains a list of each group of synonyms (in JSON notation):
 	
-    CategoryAliases = \
 	[
-		["SERIES", "Series", "series", "serie"],
-		["CHILDREN", "Children", "kids"], 
-		["DOCUMENTARY", "documentary", "educational"], 
-		["ENTERTAINMENT", "Entertainment", "entertainment"], 
-		["MOVIES", "Movie", "movie", "film", "Film", "drama", "Drama"], 
-		["SPORT", "Sport", "sport", "Football", "football", "Fodbold", "fodbold"], 
-		["UNCATEGORIZED", "Uncategorized", "", "Ukategoriseret"]
+	   ["SERIES", "Series", "series", "serie"],
+	   ["CHILDREN", "Children", "kids"], 
+	   ["DOCUMENTARY", "documentary", "educational"], 
+	   ["ENTERTAINMENT", "Entertainment", "entertainment"], 
+	   ["MOVIES", "Movie", "movie", "film", "Film", "drama", "Drama"], 
+	   ["SPORT", "Sport", "sport", "Football", "football", "Fodbold", "fodbold"], 
+	   ["UNCATEGORIZED", "Uncategorized", "", "Ukategoriseret"]
 	]
 
 Every time the plugin receives a category name from MythTV, it will see if it appears in any of the synonym lists - and if it does, it will be replaced by the first member in the list.
@@ -47,22 +46,40 @@ For instance, if MythTV says that a recording belongs to the "Football" category
 
 You can edit this file to manage the categories your schedule provider throws at you.
 
-
 ###Experimental: Title split
 
-As described in [[Experimental: Series, seasons and episodes|Experimental:-Series,-seasons-and-episodes#fixing-the-titlesubtitle-mix-up]], sometimes the title of a recording needs fixing up, using "title splitter".
+As described in [[Experimental: Series, seasons and episodes|Experimental:-Series,-seasons-and-episodes#fixing-the-titlesubtitle-mix-up]], sometimes the schedule providers mangle the title/subtitle of a recording.
 
-Thsese are defined the TITLE_SPLITTERS list:
+To fix this, the plug-in looks in the _title splitters_ list:
 
-	TITLE_SPLITTERS = ['-', ':']
+    MythRecordings.bundle/Contents/Resources/TitleSplitters.json
 
-You can add to or remove from the list as you want - the above works for me.
+This file contains a list (in JSON notation) of the strings needed to split a compound title into it's proper title/subtitle parts:
 
-For exceptional cases where we _don't_ want the title splitting to take place, we add entries to TITLE_NOSPLITTERS:
+	[
+	   "-", 
+	   ":"
+	]
 
-	TITLE_NOSPLITTERS = ["^CSI: New York"]
+All titles are checked for the occurrence of any of these splitters - and if they are found, the title is split into title/subtitle around the first occurrence of the splitter.
+
+For instance the title "Sherlock Holmes: The Hound of the Baskervilles" is split into the title "Sherlock Holmes", and the subtitle "The Hound of the Baskervilles".
+
+You can add to or remove from the list as you want.
+
+For exceptional cases where we _don't_ want the title splitting to take place, we add entries to the file
+
+    MythRecordings.bundle/Contents/Resources/TitleSplitExemptions.json
 
 Titles that match any of the regular expressions in this list are excluded from title splitting
+
+For instance, I record the two series "CSI" and "CSI: New York", and I don't want them to be combined into one (even though there's a ":" in the title).
+
+So I've added the following entry to the title split exemptions file: 
+
+	[
+	   "^CSI: New York"
+	]
 
 ###Adding browse-by subchannels
 
