@@ -49,7 +49,7 @@ If several recordings have the same title, the plug-in will assume that they are
 
 Notice how some series (eg. "CSI: New York" in the screenshot above) have an image - and sometimes even a description - associated with them, whereas others just have a generic film reel.
 
-The image and description comes from MythTV - see [Configuration: MyhTV series metadata|Configuration#Series_metadata]
+The image and description comes from MythTV - see [[Configuration: MythTV series metadata|Configuration#Series_metadata]] for details.
 
 Opening a series entry will list the episodes, sorted by recording date:
 
