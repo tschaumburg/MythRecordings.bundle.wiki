@@ -45,7 +45,7 @@ Every time the plugin receives a category name from MythTV, it will see if it ap
 
 For instance, if MythTV says that a recording belongs to the "Football" category, it will be put in the "SPORT" category.
 
-You can edit this file to match the categories your MythTV server throws at you.
+You can edit this file to manage the categories your schedule provider throws at you.
 
 
 ###Experimental: Title split
